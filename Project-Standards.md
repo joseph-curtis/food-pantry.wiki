@@ -1,5 +1,13 @@
 # Versions
-PHPStorm version 2020.3.3Our project will largely be built in Java 16. The project also contains a web-based component that will be built in PHP version 7.3.9 and JavaScript version ES5. The Java portion of the project will be built in IntelliJ IDEA version 2021.1, and the PHP portion of the project will be built in PHPStorm version 2020.3.3.
+
+### Languages
+1. Java 16
+1. PHP 7.3.9
+1. JavaScript ES5
+
+### IDEs
+1. IntelliJ IDEA 2021.1
+1. PHPStorm 2020.3.3
 
 # Coding Standards
 For Java standards, we are following the program style guide found in the appendix of Objects First with Java, with one exception. The full style guide is found here:
@@ -7,7 +15,7 @@ https://www.bluej.org/objects-first/styleguide.html
 
 
 
-The one change we are making is to ignore rule 2.3, which states that opening “braces for classes and methods are alone on one line.” In our case, we will be following rule 2.4 for all code blocks, so that opening curly braces will never stand alone on one line. For example:
+The one change we are making is to ignore rule 2.3, which states that "opening braces for classes and methods are alone on one line.” In our case, we will be following rule 2.4 for all code blocks, so that opening curly braces will never stand alone on one line. For example:
 
     Class SampleClass {
         //code here
