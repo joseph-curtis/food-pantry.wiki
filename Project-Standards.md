@@ -1,7 +1,7 @@
 # Versions
 
 ### Languages
-1. Java 16
+1. Java 16 ([Oracle OpenJDK](https://www.oracle.com/java/technologies/javase-jdk16-downloads.html))
 1. PHP 7.3.9
 1. JavaScript ES5
 
