@@ -1,4 +1,4 @@
-![Entity Relationship Diagram](https://i.ibb.co/nkgK6Kb/ERD.png)
+![Entity Relationship Diagram](https://i.ibb.co/mCJM7dY/ERD.png)
 
 
 ***
@@ -24,7 +24,7 @@
 
 ## MESSAGE
 * PK_Message_ID
-* FK_Person_ID_from
+* FK_FromPerson_ID_from
   * (1:1) `PERSON` sends (0:M) `MESSAGE`
 * FK_Template_ID
   * (0:1) `TEMPLATE` constructs (0:M) `MESSAGE`
@@ -35,11 +35,12 @@
 ***
 
 ## RECIPIENT
-* PK_RecipientList_ID
-* FK_Person_ID
+* PK_Recipient_ID
+* FK_ToPerson_ID
   * (1:1) `PERSON` is (0:M) `RECIPIENT`
 * FK_Message_ID
   * (1:1) `MESSAGE` has (0:M) `RECIPIENT`
+* to_email
 
 ***
 
