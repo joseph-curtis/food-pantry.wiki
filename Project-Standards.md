@@ -42,7 +42,7 @@ To ensure the security of our users, we have agreed upon these password requirem
 * _Primary keys_ will have **CamelCase** and `PK_` in front and `_ID` on end, ie:  `PK_NamedKey_ID`
 * _Foreign keys_ will have **CamelCase** and `FK_` in front and `_ID` on end, ie:  `FK_NamedKey_ID`
 * _Views_ and _cursors_ will have `VIEW_` and `CURS_`  in front and **CamelCase**
-* All _attributes_ are **lowercase**
+* All _attributes_ are **lowercase** with underscores.
 
 # Design Standards
 To ensure unity with other PCC services, we will use the brand standard color palette as described in the style guide here: https://www.pcc.edu/web-services/style-guide/basics/color/
