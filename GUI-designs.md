@@ -1,23 +1,23 @@
 # Subscriber Account Creation/Login
 
 ### Login page
-![Account Login](https://i.ibb.co/ccCqjNJ/Account-Login.jpg)
+[[images/GUI-demos/account-login.jpg|Account Login]]
 ***
 
 ### Registration page
-![Account Creation](https://i.ibb.co/fHxyLj7/Account-Creation.jpg)
+[[images/GUI-demos/account-creation.jpg|Account Creation]]
 ***
 
 # Employee Interface
 
 ### Send Notification
-![Send Notification](https://i.ibb.co/VYXSnBx/Send-Notification.jpg)
+[[images/GUI-demos/send-notification.jpg|Send Notification]]
 ***
 
 ### Template Creation
-![Template Creation](https://i.ibb.co/4gYkYnr/Template-Creation.jpg)
+[[images/GUI-demos/template-creation.jpg|Template Creation]]
 ***
 
 ### Review Notifications
-![Review Notifications](https://i.ibb.co/XJTSzRf/Review-Notification-Log.jpg)
+[[images/GUI-demos/review-notification-log.jpg|Review Notifications]]
 ***

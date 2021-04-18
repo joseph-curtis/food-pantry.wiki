@@ -1,5 +1,6 @@
-![Entity Relationship Diagram](https://i.ibb.co/mCJM7dY/ERD.png)
+# Entity Relationship Diagram
 
+<a href="files/ERD.pdf">[[images/database/ERD.png|Entity Relationship Diagram]]</a>
 
 ***
 
@@ -43,4 +44,3 @@
 * to_email
 
 ***
-
