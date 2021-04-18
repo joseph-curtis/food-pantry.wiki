@@ -1,6 +1,7 @@
-# Entity Relationship Diagram
-
-<a href="files/ERD.pdf">[[images/database/ERD.png|Entity Relationship Diagram]]</a>
+<figure>
+  <a href="files/ERD.pdf">[[images/database/ERD.png|Entity Relationship Diagram]]</a>
+  <br/><figcaption><a href="files/ERD.pdf"><i>Entity Relationship Diagram</i></a></figcaption>
+</figure>
 
 ***
 
